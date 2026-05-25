@@ -1,7 +1,5 @@
 PREFIX = /usr/local
 #CPPFLAGS = -DDEBUG
-CFLAGS = -I/usr/X11R6/include
-LDFLAGS = -L/usr/X11R6/lib
 LDLIBS = -lxkbfile -lX11
 OBJ = xkblayout.o
 BIN = xkblayout
